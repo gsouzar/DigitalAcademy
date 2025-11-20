@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Digital Academy - Cursos</title>
+    <link rel="icon" href="../src/assets/digitalacademy.png" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../src/css/produtos.css" />
+    <link rel="stylesheet" href="../src/css/index.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="divHeader">
+        <img
+          src="assets/digitalacademy.png"
+          title="Digital Academy"
+          class="logo"
+        />
+        <nav>
+          <ul class="icons">
+            <a href="index.html"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="30"
+                height="30"
+                fill="white"
+                class="bi bi-house"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M8.707 1.5a1 1 0 0 0-1.414 0L.646 8.146a.5.5 0 0 0 .708.708L2 8.207V13.5A1.5 1.5 0 0 0 3.5 15h9a1.5 1.5 0 0 0 1.5-1.5V8.207l.646.647a.5.5 0 0 0 .708-.708L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293zM13 7.207V13.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V7.207l5-5z"
+                />
+              </svg>
+            </a>
+            <a href="produtos.html"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="30"
+                height="30"
+                fill="white"
+                class="bi bi-bag"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M8 1a2.5 2.5 0 0 1 2.5 2.5V4h-5v-.5A2.5 2.5 0 0 1 8 1m3.5 3v-.5a3.5 3.5 0 1 0-7 0V4H1v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V4zM2 5h12v9a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1z"
+                />
+              </svg>
+            </a>
+            <a href="contato.html"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="30"
+                height="30"
+                fill="white"
+                class="bi bi-person"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M8 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6m2-3a2 2 0 1 1-4 0 2 2 0 0 1 4 0m4 8c0 1-1 1-1 1H3s-1 0-1-1 1-4 6-4 6 3 6 4m-1-.004c-.001-.246-.154-.986-.832-1.664C11.516 10.68 10.289 10 8 10s-3.516.68-4.168 1.332c-.678.678-.83 1.418-.832 1.664z"
+                />
+              </svg>
+            </a>
+            <a href="encomendas.html"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="30"
+                height="30"
+                fill="white"
+                class="bi bi-box-seam"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M8.186 1.113a.5.5 0 0 0-.372 0L1.846 3.5l2.404.961L10.404 2zm3.564 1.426L5.596 5 8 5.961 14.154 3.5zm3.25 1.7-6.5 2.6v7.922l6.5-2.6V4.24zM7.5 14.762V6.838L1 4.239v7.923zM7.443.184a1.5 1.5 0 0 1 1.114 0l7.129 2.852A.5.5 0 0 1 16 3.5v8.662a1 1 0 0 1-.629.928l-7.185 2.874a.5.5 0 0 1-.372 0L.63 13.09a1 1 0 0 1-.63-.928V3.5a.5.5 0 0 1 .314-.464z"
+                />
+              </svg>
+            </a>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="categorias">
+      <h2>Categorias</h2>
+      <div class="cat-buttons">
+        <button>Programação</button>
+        <button>Design</button>
+        <button>Marketing</button>
+        <button>Produtividade</button>
+        <button>Negócios</button>
+      </div>
+    </section>
+
+    <section id="nossos-cursos">
+      <h2>Nossos Cursos</h2>
+      <div class="grid">
+        <div class="card">
+          <img
+            src="assets/ldp.webp"
+            alt="Lógica de Programação"
+            data-title="Curso de Programação"
+            data-price="R$ 97,00"
+            data-description="Aprenda lógica de programação do zero e dê os primeiros passos no desenvolvimento"
+          />
+          <div class="content">
+            <h3>Curso de Programação</h3>
+            <p>
+              Aprenda lógica de programação do zero e dê os primeiros passos no
+              desenvolvimento.
+            </p>
+            <div class="price">R$ 97,00</div>
+            <button class="btn-buy open-modal">Comprar Agora</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img
+            src="assets/mktg.jpg"
+            alt="Marketing Digital"
+            data-title="Marketing Digital"
+            data-price="R$ 149,00"
+            data-description="Aprenda estratégias práticas para vender mais usando redes sociais e anúncios pagos."
+          />
+          <div class="content">
+            <h3>Marketing Digital</h3>
+            <p>
+              Aprenda estratégias práticas para vender mais usando redes sociais
+              e anúncios pagos.
+            </p>
+            <div class="price">R$ 149,00</div>
+            <button class="btn-buy open-modal">Comprar Agora</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img
+            src="assets/cursos-de-marketing-digital-gratuitos-1.jpg"
+            alt="Design Gráfico"
+            data-title="Design Gráfico"
+            data-price="R$ 120,00"
+            data-description="Domine Photoshop e Illustrator criando artes profissionais impressionantes."
+          />
+          <div class="content">
+            <h3>Design Gráfico</h3>
+            <p>
+              Domine Photoshop e Illustrator criando artes profissionais
+              impressionantes.
+            </p>
+            <div class="price">R$ 120,00</div>
+            <button class="btn-buy open-modal">Comprar Agora</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img
+            src="assets/texts-excel-intermediario-desktop.webp"
+            alt="Excel Avançado"
+            data-title="Excel Avançado"
+            data-price="R$ 76,00"
+            data-description="Domine fórmulas avançadas, dashboards e automações profissionais."
+          />
+          <div class="content">
+            <h3>Excel Avançado</h3>
+            <p>
+              Domine fórmulas avançadas, dashboards e automações profissionais.
+            </p>
+            <div class="price">R$ 76,00</div>
+            <button class="btn-buy open-modal">Comprar Agora</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img
+            src="assets/web-design-header.jpg"
+            alt="Web Design"
+            data-title="Web Design"
+            data-price="R$ 160,00"
+            data-description="Aprenda a criar interfaces modernas e responsivas usando Figma, HTML e CSS."
+          />
+          <div class="content">
+            <h3>Web Design</h3>
+            <p>
+              Aprenda a criar interfaces modernas e responsivas usando Figma,
+              HTML e CSS.
+            </p>
+            <div class="price">R$ 160,00</div>
+            <button class="btn-buy open-modal">Comprar Agora</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <img
+            src="assets/gestao-de-projetos-o-que-e-guia-qual-importancia-PMI.jpg"
+            alt="Gestão de Projetos"
+            data-title="Gestão de Projetos"
+            data-price="R$ 200,00"
+            data-description="Aprenda a liderar projetos eficientes com técnicas modernas e ferramentas estratégicas"
+          />
+          <div class="content">
+            <h3>Gestão de Projetos</h3>
+            <p>
+              Aprenda a liderar projetos eficientes com técnicas modernas e
+              ferramentas estratégicas
+            </p>
+            <div class="price">R$ 200,00</div>
+            <button class="btn-buy open-modal">Comprar Agora</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="beneficios">
+      <h2>Por que estudar conosco?</h2>
+      <div class="benefit-grid">
+        <div class="benefit">
+          <h3>🚀 Conteúdo Direto ao Ponto</h3>
+          <p>Aulas rápidas, objetivas e sem enrolação.</p>
+        </div>
+        <div class="benefit">
+          <h3>🎓 Certificado Incluso</h3>
+          <p>Todos os cursos acompanham certificado de conclusão.</p>
+        </div>
+        <div class="benefit">
+          <h3>🎧 Suporte ao Aluno</h3>
+          <p>Tire dúvidas e receba ajuda sempre que precisar.</p>
+        </div>
+        <div class="benefit">
+          <h3>💼 Prática Real</h3>
+          <p>Exercícios e projetos do mundo real.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="depoimentos">
+      <h2>Depoimentos de Alunos</h2>
+      <div class="depo-grid">
+        <div class="depo">
+          <p>"Curso excelente! Conteúdo direto ao ponto e bem explicado."</p>
+          <span>— João Pereira</span>
+        </div>
+        <div class="depo">
+          <p>"Aprendi muito rápido e já estou aplicando no trabalho!"</p>
+          <span>— Maria Silva</span>
+        </div>
+        <div class="depo">
+          <p>"Vale cada centavo. Recomendo demais!"</p>
+          <span>— Lucas Andrade</span>
+        </div>
+      </div>
+    </section>
+
+    <footer>© 2025 Digital Academy — Todos os direitos reservados.</footer>
+
+    <div id="modal-compra" class="modal">
+      <div class="modal-content">
+        <span class="close-btn">&times;</span>
+        <div class="modal-header">
+          <i class="fas fa-shopping-cart"></i>
+          <h3 id="modal-title">Confirmação de Compra</h3>
+        </div>
+
+        <div class="modal-body">
+                <img id="modal-img" src="" alt="Imagem do Curso" />
+                <h4 id="curso-nome"></h4>
+                <p id="curso-desc"></p>
+                <p class="modal-price" id="curso-preco"></p>
+
+                <div class="form-pedido">
+                    <label for="modal-nome">Seu Nome:</label>
+                    <input type="text" id="modal-nome" placeholder="Seu nome completo" required>
+                    
+                    <label for="modal-email">Seu E-mail:</label>
+                    <input type="email" id="modal-email" placeholder="Para onde enviaremos o acesso" required>
+                    
+                    <label for="modal-cupom">Cupom (opcional):</label>
+                    <input type="text" id="modal-cupom" placeholder="Insira seu código de desconto">
+                </div>
+                </div>
+
+            <div class="modal-footer">
+                <button class="btn-finalizar">Finalizar Compra <i class="fas fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </div>
+      </div>
+    </div>
+    <script src="../src/js/pop_up.js"></script>
+  </body>
+</html>

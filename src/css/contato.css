@@ -1,0 +1,230 @@
+:root {
+    --primary-color: #007bff; /* Azul vibrante para destaque */
+    --secondary-color: #0056b3; /* Azul mais escuro para hover */
+    --accent-color: #64d6ff; /* Azul claro para botões */
+    --text-color: #333;
+    --light-text-color: #f8f9fa; /* Texto branco */
+    --background-light: #f5f7fa; /* Fundo de seção leve */
+    --header-bg: #0673a1; /* Cor de fundo do cabeçalho original */
+}
+
+body {
+    margin: 0;
+    border: 0;
+    /* Certifique-se de que 'Poppins' está importada no HTML */
+    font-family: 'Poppins', sans-serif; 
+    line-height: 1.6;
+    color: var(--text-color);
+}
+
+/* Garante box-sizing consistente */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+/* ===================== 
+   HEADER E NAVEGAÇÃO 
+   ===================== */
+header {
+    background-color: var(--header-bg);
+    /* Remove padding incorreto (px 0 50px 250px) e usa apenas padding horizontal */
+    padding: 10px 0; 
+}
+
+.divHeader {
+    display: flex;
+    justify-content: space-between; /* Espaça logo e nav */
+    align-items: center;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo {
+    width: auto; /* Deixa o logo responsivo */
+    max-width: 150px;
+    margin: 0;
+}
+
+nav {
+    color: var(--light-text-color);
+    font-size: 18px; /* Reduz para um tamanho mais padrão */
+    position: static; /* Remove position absolute para fluxo normal */
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 20px; /* Espaço entre os ícones */
+}
+
+nav li {
+    display: inline;
+    margin-right: 0; /* Removido, pois gap já faz isso */
+}
+
+nav a {
+    color: var(--light-text-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--accent-color); /* Efeito hover para os ícones */
+}
+
+/* Correção: Remove definições de ícones Bx Box que não existem no seu HTML */
+.bx-home:before, .bx-box:before, .bx-contact-book:before, .bx-shopping-bag:before {
+    content: none; 
+}
+
+/* Estilo dos ícones SVG */
+.bi {
+    width: 30px;
+    height: 30px;
+    fill: currentColor; /* Usa a cor definida pelo 'a' ou 'nav' */
+    vertical-align: middle;
+}
+/* ===================== 
+   CONTATO (ESTILO FORMULÁRIO)
+   ===================== */
+
+.contato {
+    background: var(--background-light, #f5f7fa);
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.contato-container {
+    max-width: 700px;
+    margin: auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.contato h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    position: relative;
+    padding-bottom: 15px;
+    color:  #000000;
+}
+
+.contato h2::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90px;
+    height: 4px;
+    background: var(--primary-color, #007bff);
+    border-radius: 2px;
+}
+
+.contato p {
+    font-size: 1.05rem;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Estilos do Formulário */
+.form-contato {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--text-color, #333);
+    font-size: 1rem;
+}
+
+.form-contato input[type="text"],
+.form-contato input[type="email"],
+.form-contato input[type="tel"],
+.form-contato select,
+.form-contato textarea {
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    width: 100%;
+}
+
+.form-contato input:focus,
+.form-contato select:focus,
+.form-contato textarea:focus {
+    border-color: var(--primary-color, #007bff);
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+    outline: none;
+}
+
+.form-contato textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* Estilo do Botão de Envio (usando a classe btn existente ou criando um novo) */
+.btn-submit {
+    /* Baseado no estilo .btn, mas como botão de bloco */
+    display: block;
+    width: 100%;
+    padding: 15px 25px;
+    background-color: var(--primary-color, #007bff);
+    color: white;
+    font-weight: 700;
+    font-size: 1.15rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 10px;
+    box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+}
+
+.btn-submit:hover {
+    background-color: var(--secondary-color, #0056b3);
+    transform: translateY(-1px);
+}
+
+/* Responsividade para o formulário */
+@media(max-width: 600px) {
+    .contato {
+        padding: 40px 15px;
+    }
+    
+    .contato-container {
+        padding: 25px;
+        border-radius: 10px;
+    }
+
+    .contato h2 {
+        font-size: 2rem;
+    }
+    
+    .form-contato input,
+    .form-contato select,
+    .form-contato textarea {
+        padding: 10px 12px;
+    }
+
+    .btn-submit {
+        font-size: 1rem;
+        padding: 12px 20px;
+    }
+}
